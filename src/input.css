@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+
+.cards{
+    @apply flex flex-col justify-between gap-7 relative overflow-hidden transition
+}
+
+.cards:hover{
+    @apply shadow-[4px_4px_80px_0px_rgba(0,_0,_0,_0.1)] cursor-pointer
+}
+
+.cards img{
+    @apply  rounded-[6px]
+}
+
+
+.addCart{
+    @apply bg-white flex gap-2 transition-transform border py-3 px-[40px] rounded-4xl max-w-[300px] justify-center items-center absolute left-[70px] top-[295px]
+}
+
+.addCart:hover{
+    @apply bg-red-200 cursor-pointer border-red-200 animate-pulse
+}
+
+h1{
+    @apply text-gray-500
+}
+
+h2{
+    @apply font-bold text-[18px]
+}
+
+h3{
+    @apply text-red-500 font-bold
+}
